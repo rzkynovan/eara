@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Datasets (download with scripts/download_data.sh)
+data/
+
+# Large or sensitive experiment outputs (model snapshots, reconstructed images)
+results/**/snaps.pt
+results/**/attack_imgs.pt
+results/_old_attack_beta1e-4/
+results/pilot/
+results/revision_queue.log
+logs/
+figures/
+
+# Paper draft and private working notes (not part of the code release)
+paper/
+paper_draft_final.*
+PAPER_KNOWLEDGE.md
+PROGRESS.md
+REVISI_DOSEN.md
+IMPROVEMENT_PLAN.md
+
+# OS / editor
+.DS_Store
+*.swp

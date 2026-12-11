@@ -1,0 +1,110 @@
+{
+ "cifar10|iid|krum": {
+  "rho_client": 0.00038632468157011324,
+  "rho_client_sd": 0.14511522489055165,
+  "psnr_hi": 12.950914413717799,
+  "psnr_lo": 9.165394000129329
+ },
+ "cifar10|iid|median": {
+  "rho_client": -0.20669934640522877,
+  "rho_client_sd": 0.20861188606000067,
+  "psnr_hi": null,
+  "psnr_lo": 7.867508797073288
+ },
+ "cifar10|iid|fedavg": {
+  "rho_client": null,
+  "rho_client_sd": null,
+  "psnr_hi": null,
+  "psnr_lo": 8.880088646640615
+ },
+ "cifar10|noniid|krum": {
+  "rho_client": 0.04739859967038898,
+  "rho_client_sd": 0.15115347686909178,
+  "psnr_hi": 12.964032115333877,
+  "psnr_lo": 9.082063371709001
+ },
+ "cifar10|noniid|median": {
+  "rho_client": -0.09313725490196079,
+  "rho_client_sd": 0.5395943412013479,
+  "psnr_hi": 8.000160515725455,
+  "psnr_lo": 8.281622592031265
+ },
+ "cifar10|noniid|fedavg": {
+  "rho_client": 0.30065359477124187,
+  "rho_client_sd": 0.6268491164664866,
+  "psnr_hi": null,
+  "psnr_lo": 8.759800889959825
+ },
+ "chmnist|iid|krum": {
+  "rho_client": -0.12327890368178727,
+  "rho_client_sd": 0.0742201712944444,
+  "psnr_hi": 16.452164143355347,
+  "psnr_lo": 10.443307104432812
+ },
+ "chmnist|iid|median": {
+  "rho_client": -0.3300653594771242,
+  "rho_client_sd": 0.18172550006911098,
+  "psnr_hi": 10.824756399030736,
+  "psnr_lo": 9.826945730541663
+ },
+ "chmnist|iid|fedavg": {
+  "rho_client": null,
+  "rho_client_sd": null,
+  "psnr_hi": null,
+  "psnr_lo": 9.515469816445384
+ },
+ "chmnist|noniid|krum": {
+  "rho_client": 0.12746201591721384,
+  "rho_client_sd": 0.20271423047961074,
+  "psnr_hi": 16.663767111318307,
+  "psnr_lo": 9.631971191462835
+ },
+ "chmnist|noniid|median": {
+  "rho_client": 0.18137254901960786,
+  "rho_client_sd": 0.34930555316696515,
+  "psnr_hi": 11.011467448427103,
+  "psnr_lo": 9.127242147703896
+ },
+ "chmnist|noniid|fedavg": {
+  "rho_client": 0.23415055228626405,
+  "rho_client_sd": 0.22712366735500153,
+  "psnr_hi": null,
+  "psnr_lo": 9.540515970370748
+ },
+ "lfw|iid|krum": {
+  "rho_client": -0.14740011548452844,
+  "rho_client_sd": 0.08586668314950154,
+  "psnr_hi": 14.461534205661142,
+  "psnr_lo": 9.997294105180861
+ },
+ "lfw|iid|median": {
+  "rho_client": -0.07924836601307192,
+  "rho_client_sd": 0.32812333129995613,
+  "psnr_hi": 10.245057432265176,
+  "psnr_lo": 9.479529951990601
+ },
+ "lfw|iid|fedavg": {
+  "rho_client": null,
+  "rho_client_sd": null,
+  "psnr_hi": null,
+  "psnr_lo": 10.774327705399651
+ },
+ "lfw|noniid|krum": {
+  "rho_client": 0.10834065703893207,
+  "rho_client_sd": 0.1574735453297288,
+  "psnr_hi": 15.04761704425446,
+  "psnr_lo": 10.11672280617574
+ },
+ "lfw|noniid|median": {
+  "rho_client": -0.17075163398692814,
+  "rho_client_sd": 0.3125008009729579,
+  "psnr_hi": 9.725580911644059,
+  "psnr_lo": 9.688016674821457
+ },
+ "lfw|noniid|fedavg": {
+  "rho_client": 0.235453604460695,
+  "rho_client_sd": 0.19094554696010665,
+  "psnr_hi": null,
+  "psnr_lo": 10.346741260759208
+ }
+}

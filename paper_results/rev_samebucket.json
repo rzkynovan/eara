@@ -1,0 +1,68 @@
+[
+ {
+  "ds": "cifar10",
+  "method": "eara_krum",
+  "sel_frac": 0.101,
+  "plain_psnr": 9.923000076813372,
+  "plain_ssim": 0.04997731155405442,
+  "plain_n": 3,
+  "subtract_psnr": 12.045050899471216,
+  "subtract_ssim": 0.059213467058725655,
+  "subtract_n": 3
+ },
+ {
+  "ds": "cifar10",
+  "method": "eara_krum_lam0",
+  "sel_frac": 0.094,
+  "plain_psnr": 10.593081246420988,
+  "plain_ssim": 0.07232627753789227,
+  "plain_n": 3,
+  "subtract_psnr": 11.261787895246641,
+  "subtract_ssim": 0.09211142919957638,
+  "subtract_n": 3
+ },
+ {
+  "ds": "chmnist",
+  "method": "eara_krum",
+  "sel_frac": 0.104,
+  "plain_psnr": 11.431934671961356,
+  "plain_ssim": 0.17429309462507567,
+  "plain_n": 3,
+  "subtract_psnr": 13.80509078918069,
+  "subtract_ssim": 0.1850394895300269,
+  "subtract_n": 3
+ },
+ {
+  "ds": "chmnist",
+  "method": "eara_krum_lam0",
+  "sel_frac": 0.092,
+  "plain_psnr": 11.048149014223037,
+  "plain_ssim": 0.14825686517482004,
+  "plain_n": 3,
+  "subtract_psnr": 13.358574734025254,
+  "subtract_ssim": 0.17411578260362148,
+  "subtract_n": 3
+ },
+ {
+  "ds": "lfw",
+  "method": "eara_krum",
+  "sel_frac": 0.101,
+  "plain_psnr": 12.880770749085876,
+  "plain_ssim": 0.09872363735485123,
+  "plain_n": 3,
+  "subtract_psnr": 13.260450676955506,
+  "subtract_ssim": 0.07959664760467906,
+  "subtract_n": 3
+ },
+ {
+  "ds": "lfw",
+  "method": "eara_krum_lam0",
+  "sel_frac": 0.109,
+  "plain_psnr": 13.346169142655112,
+  "plain_ssim": 0.0892874605099981,
+  "plain_n": 3,
+  "subtract_psnr": 14.066348712641663,
+  "subtract_ssim": 0.10647665522992611,
+  "subtract_n": 3
+ }
+]

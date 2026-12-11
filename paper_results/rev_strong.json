@@ -1,0 +1,90 @@
+[
+ {
+  "method": "eara_krum",
+  "lf": 0.3428,
+  "adaptive": 0.3311,
+  "alie": 0.3875,
+  "ipm": 0.3921,
+  "alie_sigma": 0.2712
+ },
+ {
+  "method": "eara_krum_lam0",
+  "lf": 0.363,
+  "adaptive": 0.355,
+  "alie": 0.326,
+  "ipm": 0.3332,
+  "alie_sigma": 0.1702
+ },
+ {
+  "method": "eara_nnm",
+  "lf": 0.4253,
+  "adaptive": null,
+  "alie": 0.4858,
+  "ipm": 0.4597,
+  "alie_sigma": 0.4073
+ },
+ {
+  "method": "eara_median",
+  "lf": 0.1625,
+  "adaptive": 0.1302,
+  "alie": 0.1225,
+  "ipm": 0.1348,
+  "alie_sigma": 0.1236
+ },
+ {
+  "method": "bucketing_dp",
+  "lf": 0.3631,
+  "adaptive": 0.334,
+  "alie": 0.3043,
+  "ipm": 0.2938,
+  "alie_sigma": 0.1403
+ },
+ {
+  "method": "smea_dp",
+  "lf": 0.4483,
+  "adaptive": 0.4441,
+  "alie": 0.4915,
+  "ipm": 0.4607,
+  "alie_sigma": 0.4345
+ },
+ {
+  "method": "nnm_dp",
+  "lf": 0.4385,
+  "adaptive": 0.4401,
+  "alie": 0.4907,
+  "ipm": 0.4687,
+  "alie_sigma": 0.4418
+ },
+ {
+  "method": "krum_dp",
+  "lf": 0.2618,
+  "adaptive": 0.1725,
+  "alie": 0.2009,
+  "ipm": 0.1003,
+  "alie_sigma": 0.1053
+ },
+ {
+  "method": "krum_nodp",
+  "lf": 0.2363,
+  "adaptive": null,
+  "alie": 0.2853,
+  "ipm": 0.0974,
+  "alie_sigma": null
+ },
+ {
+  "method": "median_nodp",
+  "lf": 0.2161,
+  "adaptive": null,
+  "alie": 0.26,
+  "ipm": 0.2426,
+  "alie_sigma": null
+ },
+ {
+  "method": "fedavg_nodp",
+  "lf": 0.4615,
+  "adaptive": null,
+  "alie": 0.4891,
+  "ipm": 0.472,
+  "alie_sigma": null
+ }
+]

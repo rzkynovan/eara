@@ -1,0 +1,200 @@
+[
+ {
+  "ds": "cifar10",
+  "dist": "iid",
+  "rule": "krum",
+  "rho_round": 0.3962969619506085,
+  "rho_client": -0.16339115657626416,
+  "psnr_high_e": 13.512972011217732,
+  "psnr_low_e": 9.48790494747203,
+  "gini": 0.07342982339662728,
+  "E_max_share": 0.064
+ },
+ {
+  "ds": "cifar10",
+  "dist": "noniid",
+  "rule": "krum",
+  "rho_round": 0.40761973229205445,
+  "rho_client": -0.10804192661670588,
+  "psnr_high_e": 13.078329675492368,
+  "psnr_low_e": 8.802308833228343,
+  "gini": 0.148025407346037,
+  "E_max_share": 0.08
+ },
+ {
+  "ds": "cifar10",
+  "dist": "iid",
+  "rule": "median",
+  "rho_round": -0.1792760180995475,
+  "rho_client": -0.13725490196078433,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 7.992864391276956,
+  "gini": 0.41415751376482385,
+  "E_max_share": 0.25523205176953045
+ },
+ {
+  "ds": "cifar10",
+  "dist": "noniid",
+  "rule": "median",
+  "rho_round": -0.1114027149321267,
+  "rho_client": 0.4754901960784314,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 8.357951532600167,
+  "gini": 0.49972697300296026,
+  "E_max_share": 0.35300750441228423
+ },
+ {
+  "ds": "cifar10",
+  "dist": "iid",
+  "rule": "fedavg",
+  "rho_round": NaN,
+  "rho_client": NaN,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 8.803907850243023,
+  "gini": 0.0,
+  "E_max_share": 0.05
+ },
+ {
+  "ds": "cifar10",
+  "dist": "noniid",
+  "rule": "fedavg",
+  "rho_round": 0.21508228196772364,
+  "rho_client": 0.6200980392156864,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 8.795360263293746,
+  "gini": 0.20395186216324535,
+  "E_max_share": 0.09227958721894121
+ },
+ {
+  "ds": "chmnist",
+  "dist": "iid",
+  "rule": "krum",
+  "rho_round": 0.40761973229205445,
+  "rho_client": -0.186963142502909,
+  "psnr_high_e": 17.401989362912726,
+  "psnr_low_e": 10.583015956357835,
+  "gini": 0.10485123299583825,
+  "E_max_share": 0.077
+ },
+ {
+  "ds": "chmnist",
+  "dist": "noniid",
+  "rule": "krum",
+  "rho_round": 0.3906355767798855,
+  "rho_client": 0.3602941176470589,
+  "psnr_high_e": 17.89224019630821,
+  "psnr_low_e": 9.985271787793204,
+  "gini": 0.3385354141656663,
+  "E_max_share": 0.132
+ },
+ {
+  "ds": "chmnist",
+  "dist": "iid",
+  "rule": "median",
+  "rho_round": -0.15574660633484164,
+  "rho_client": -0.4607843137254902,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 9.04919032421349,
+  "gini": 0.42634151538513776,
+  "E_max_share": 0.33367936765435197
+ },
+ {
+  "ds": "chmnist",
+  "dist": "noniid",
+  "rule": "median",
+  "rho_round": 0.05552161815036735,
+  "rho_client": 0.21568627450980393,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 9.049395482720957,
+  "gini": 0.5188702794019597,
+  "E_max_share": 0.43477503486123903
+ },
+ {
+  "ds": "chmnist",
+  "dist": "iid",
+  "rule": "fedavg",
+  "rho_round": NaN,
+  "rho_client": NaN,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 9.654132339838695,
+  "gini": 0.0,
+  "E_max_share": 0.05
+ },
+ {
+  "ds": "chmnist",
+  "dist": "noniid",
+  "rule": "fedavg",
+  "rho_round": -0.06525884661473284,
+  "rho_client": -0.02450980392156863,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 9.30806784626441,
+  "gini": 0.24206729744249564,
+  "E_max_share": 0.0814997017852877
+ },
+ {
+  "ds": "lfw",
+  "dist": "iid",
+  "rule": "krum",
+  "rho_round": 0.3849741916091625,
+  "rho_client": -0.06748471337629476,
+  "psnr_high_e": 14.625786493552775,
+  "psnr_low_e": 9.214780478407647,
+  "gini": 0.14443928642482923,
+  "E_max_share": 0.072
+ },
+ {
+  "ds": "lfw",
+  "dist": "noniid",
+  "rule": "krum",
+  "rho_round": 0.3396831102433787,
+  "rho_client": 0.04176916784656377,
+  "psnr_high_e": 15.514562232973878,
+  "psnr_low_e": 10.037213973108884,
+  "gini": 0.2668484612388002,
+  "E_max_share": 0.118
+ },
+ {
+  "ds": "lfw",
+  "dist": "iid",
+  "rule": "median",
+  "rho_round": 0.18144796380090497,
+  "rho_client": 0.022058823529411766,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 9.548950512571745,
+  "gini": 0.5265565740789214,
+  "E_max_share": 0.4306860283792696
+ },
+ {
+  "ds": "lfw",
+  "dist": "noniid",
+  "rule": "median",
+  "rho_round": -0.08199095022624435,
+  "rho_client": -0.303921568627451,
+  "psnr_high_e": 10.831639444797776,
+  "psnr_low_e": 9.97303666419826,
+  "gini": 0.5026827623488974,
+  "E_max_share": 0.37527769824717677
+ },
+ {
+  "ds": "lfw",
+  "dist": "iid",
+  "rule": "fedavg",
+  "rho_round": NaN,
+  "rho_client": NaN,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 10.326953684076004,
+  "gini": 0.0,
+  "E_max_share": 0.04997938348009137
+ },
+ {
+  "ds": "lfw",
+  "dist": "noniid",
+  "rule": "fedavg",
+  "rho_round": 0.058732961953259555,
+  "rho_client": 0.022058823529411766,
+  "psnr_high_e": NaN,
+  "psnr_low_e": 10.198199981420926,
+  "gini": 0.10822566616747742,
+  "E_max_share": 0.07724039400026268
+ }
+]
